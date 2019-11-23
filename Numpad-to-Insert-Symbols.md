@@ -1,4 +1,5 @@
 Quickly insert frequently used symbols in med school with keyboard numpad.  
+![](https://github.com/kennyhleung/InsertSymbols/blob/master/mapping.jpg)
 
 **Setup**
 1) Download the exe from [https://github.com/kennyhleung/InsertSymbols/blob/master/Symbols.exe](https://github.com/kennyhleung/InsertSymbols/blob/master/Symbols.exe)
