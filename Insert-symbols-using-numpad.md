@@ -1,4 +1,4 @@
-Quickly insert frequently used symbols in med school with keyboard numpad.  (Customization using AutoHotKey.)
+Quickly insert frequently used symbols in med school with keyboard numpad.
 ![](https://github.com/kennyhleung/InsertSymbols/blob/master/mapping.jpg)
 
 **Setup**
@@ -10,3 +10,5 @@ _This is so that each time you (re)start your computer, this will be running alr
 
 3) Double-click on the exe to run it (this time).
 
+**Source**
+Customization using AutoHotKey.
