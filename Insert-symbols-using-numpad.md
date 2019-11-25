@@ -1,4 +1,4 @@
-Quickly insert frequently used symbols in med school with keyboard numpad. (Will not work on non-numpad, i.e. numbers above alphabets.)
+Quickly insert frequently used symbols in med school with keyboard numpad. (Will not work on non-numpad, i.e. numbers above alphabets on keyboard.)
 ![](https://github.com/kennyhleung/InsertSymbols/blob/master/mapping.jpg)
 
 **Setup**
